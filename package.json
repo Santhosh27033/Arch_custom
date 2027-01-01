@@ -1,0 +1,19 @@
+{
+  "name": "habitat-ridge-house",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "HABITAT, The Ridge House: real-time architectural experience",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "gsap": "^3.15.1",
+    "three": "0.188.0"
+  },
+  "devDependencies": {
+    "vite": "^8.4.6"
+  }
+}
